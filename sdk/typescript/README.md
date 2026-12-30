@@ -3,7 +3,7 @@
 Keep and find facts that all your agents share. It has no dependencies and runs in Node, browsers and Workers.
 
 ```ts
-import { Memo } from "memo-client";
+import { Memo } from "@doesrest/memo";
 
 const memo = new Memo({ key: process.env.MEMO_KEY!, url: "http://localhost:3000" });
 await memo.facts.remember({ text: "Invoices for Northwind go out on the 1st", topic: "Northwind", source: "Contract, page 4" });

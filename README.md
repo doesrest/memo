@@ -83,7 +83,7 @@ Keep `APP_SECRET` safe. If it changes, everyone has to sign in again.
 Create a key under Settings, then:
 
 ```ts
-import { Memo } from "memo-client";
+import { Memo } from "@doesrest/memo";
 
 const memo = new Memo({ key: process.env.MEMO_KEY!, url: "http://localhost:3000" });
 await memo.facts.remember({ text: "Invoices for Northwind go out on the 1st", topic: "Northwind", source: "Contract, page 4" });

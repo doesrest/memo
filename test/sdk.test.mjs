@@ -30,7 +30,7 @@ test("the TypeScript SDK remembers, corrects and forgets", async () => {
 
 test("the Python SDK does the same", async () => {
   const stdout = await python(`
-from memo_client import Memo, MemoError
+from doesrest_memo import Memo, MemoError
 memo = Memo("${app.key}", url="${app.url}")
 fact = memo.facts.remember("Ana likes short emails", topic="Ana", expires_in_days=30)
 print(memo.facts.recall("How does Ana like emails?")[0]["text"], fact["expiresAt"] > 0)

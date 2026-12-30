@@ -4,7 +4,7 @@ Keep and find facts that all your agents share. It needs Python 3.10 and nothing
 
 ```python
 import os
-from memo_client import Memo
+from doesrest_memo import Memo
 
 memo = Memo(os.environ["MEMO_KEY"], url="http://localhost:3000")
 memo.facts.remember("Invoices for Northwind go out on the 1st", topic="Northwind", source="Contract, page 4")

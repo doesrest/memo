@@ -1,5 +1,5 @@
 [project]
-name = "memo-client"
+name = "doesrest-memo"
 version = "0.1.0"
 description = "One memory for every AI agent you use"
 license = "MIT"
